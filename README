@@ -1,0 +1,16 @@
+@'
+# EduManage
+
+Smart School Management System.
+
+## Technology Stack
+
+- React + TypeScript
+- ASP.NET Core Web API (.NET 10)
+- PostgreSQL
+- Entity Framework Core
+
+## Architecture
+
+Modular Monolith with Clean Architecture principles.
+'@ | Set-Content README.md

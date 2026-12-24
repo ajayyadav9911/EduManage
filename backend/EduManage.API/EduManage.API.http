@@ -1,0 +1,6 @@
+@EduManage.API_HostAddress = http://localhost:5042
+
+GET {{EduManage.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
